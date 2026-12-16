@@ -1,0 +1,7 @@
+.env
+node_modules
+.DS_Store
+.secrets/
+
+# Keep the paid PDFs out of the repo
+digital/
